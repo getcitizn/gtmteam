@@ -1,5 +1,5 @@
 # Ready to Post
 
-Generated 2026-12-31T23:59:55.629Z
+Generated 2027-01-01T06:32:29.651Z
 
 _No approved drafts right now. Run `npm run review` to triage._
